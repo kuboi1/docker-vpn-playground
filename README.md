@@ -22,6 +22,7 @@ Connect to a VPN server and play around, all inside a docker container!
 ## Config
 * The **VPN** variable inside the .env file specifies which .ovpn config will be used for vpn connection.
 * Extra packages to be installed inside the container can be specified under the **packages:** field inside packages.yml. Leave only the packages: line if you don't want any extra packages installed.
+* You can put all directories and files you want to be accessible inside the container into the *playground-files* directory
 
 ## Current limitations
 * This setup currently works **only** with vpns that do not require extra authentication not included inside the .ovpn file.

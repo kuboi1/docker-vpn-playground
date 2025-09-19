@@ -6,6 +6,7 @@ services:
       - NET_ADMIN
     volumes:
       - ./config:/vpn/config
+      - ./playground-files:/playground/files
       - /dev/net/tun:/dev/net/tun
     stdin_open: true
     tty: true

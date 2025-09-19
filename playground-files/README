@@ -1,0 +1,2 @@
+You can put all files you want to be accessible inside the container here.
+They will be located at /playground/files inside the container.
