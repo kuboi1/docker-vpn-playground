@@ -1,4 +1,4 @@
-FROM ubuntu:24.04
+FROM kalilinux/kali-rolling
 
 WORKDIR /playground
 
