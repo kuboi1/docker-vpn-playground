@@ -1,0 +1,14 @@
+services:
+  vpn:
+    container_name: vpn-playground
+    build: .
+    cap_add:
+      - NET_ADMIN
+    volumes:
+      - ./config:/vpn/config
+      - /dev/net/tun:/dev/net/tun
+    stdin_open: true
+    tty: true
+    environment:
+      - VPN
+    command: bash -c "nohup openvpn --config /vpn/config/${VPN}.ovpn > /vpn/openvpn.log 2>&1 & exec bash"

@@ -1,0 +1,4 @@
+# You can put extra packages you want installed inside the container here
+# Leave only the "packages:" line if you don't want any extra packages installed
+packages:
+  - htop
